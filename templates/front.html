@@ -8,31 +8,31 @@
 <body>
 	<header>
 		<span>INTERNÍ STUDIUM</span>
-		<span>ZS</span>
-		<span>2021/2022</span>
+		<span>{{ semester }}</span>
+		<span>{{ year }}</span>
 	</header>
 	<table id="meta">
 		<tr>
 			<td>Předmět:</td>
-			<td><strong>Matematika II</strong></td>
+			<td><strong>{{ subject }}</strong></td>
 			<td>Kód předmětu:</td>
-			<td><strong>101A</strong></td>
+			<td><strong>{{ code }}</strong></td>
 		</tr>
 		<tr>
 			<td>Rozvrh:</td>
-			<td>Pondělí 13:30&ndash;17:00</td>
+			<td>{{ day }} {{ time_start }}&ndash;{{ time_end }}</td>
 			<td>Místnost:</td>
-			<td>R108</td>
+			<td>{{ room }}</td>
 		</tr>
 		<tr>
 			<td>Dotace:</td>
-			<td>2/2 KZ</td>
+			<td>{{ time_allocation }} {{ closure }}</td>
 			<td>Skupina:</td>
-			<td><strong>I. 1obor</strong></td>
+			<td><strong>{{ group }}</strong></td>
 		</tr>
 		<tr>
 			<td>Zápočty uděluje:</td>
-			<td colspan="3">PaedDr. Eva Battistová</td>
+			<td colspan="3">{{ teacher }}</td>
 		</tr>
 	</table>
 	<table id="attendance">
