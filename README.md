@@ -50,7 +50,7 @@ code = "C1978"
 year = "2022/2023"
 ```
 
-In case the same global and page variable is set, the page variable takes priority. In this particular case, the value `2022/2023` would be used for the variable `year` in the second page, whereas the first page would use `2021/2022` from the global variable.
+In case the same global and page variable is set, the page variable takes priority. In this particular case, the value `2022/2023` would be used for the variable `year` on the second page, whereas the first page would use `2021/2022` from the global variable.
 
 ### Building PDF outputs
 
