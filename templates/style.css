@@ -60,7 +60,7 @@ header {
 	justify-content: space-between;
 }
 
-table#meta {
+#meta {
 	margin: 7mm 0;
 	width: 100%;
 }
@@ -89,9 +89,10 @@ table#attendance {
 	transform: rotate(180deg); /* Hack for rotating a table by 270 degrees */
 	writing-mode: vertical-rl; /* and scaling it relatively to page size. */
 }
-table#attendance td { min-height: 5mm; width: 8mm; }
-table#attendance tr:nth-child(1) {
-	background-color: #ddd;
+table#attendance tr:nth-child(1) { background-color: #ddd }
+table#attendance td:nth-child(n+3):nth-child(-n+14) {
+	width: 8mm;
+	height: 8mm;
 }
 
 table#days th { height: 8mm }
